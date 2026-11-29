@@ -29,18 +29,18 @@ ring_top = 10;      // 2mm above plate top
 // spine
 spine_w = 20; spine_d = 22;
 spine_y0 = -62; spine_y1 = -40;       // front face at y=-40 (tangent to claw back)
-spine_top_base = 168;                  // base part spine top
+spine_top_base = 120;                  // base part spine top
 socket_w = 13; socket_d = 15; socket_depth = 28;
 tenon_w = 12.4; tenon_d = 14.4;        // 0.3/side clearance
 
 // cup shelf (on top part)
-shelf_z0 = 184; shelf_t = 8;           // underside clears body top (174) + axle stub (仮 ~186)
+shelf_z0 = 136; shelf_t = 8;           // body alone ~110 (仮, nominal 160 = body+jar) + stub allowance
 shelf_r  = 40;
 shelf_hole = 30;                       // centre hole so the axle stub can poke through (仮)
 cup_recess = 2.5;
 
 // top arm (crank hook, provisional — fit unverified)
-arm_z0 = 260; arm_t = 10;              // top at 278
+arm_z0 = 212; arm_t = 10;              // top at 222
 arm_w = 64; arm_y1 = 36;               // extends forward from spine
 slot_w = 24; slot_back = -6;           // U-notch for crank shaft, lid rests on arm
 
