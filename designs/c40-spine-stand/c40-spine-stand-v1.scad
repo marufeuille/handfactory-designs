@@ -15,13 +15,16 @@ cup_h       = 65;   // catch cup height (nominal)
 plate_w = 106; plate_d = 110; plate_t = 8; plate_r = 6;
 // plate spans y in [-66, +44]; body axis at origin
 
-// body seat (owner's revision 3, after printing the base): the centre
-// must stay FLAT — a centre island collides with the grind-adjust
-// dial on the body's underside. Catch = a low outer frame only.
-frame_ri = 32;      // frame inner face Ø64
-frame_ro = 40;      // frame outer Ø80
-frame_top = 10;     // 2mm above plate top (z=8)
-frame_arc = 240;    // open at the front for slide-in
+// body seat (owner's revision 4): back wall 10mm + centre catch as a
+// RING (outer Ø52, wall 2mm, hollow middle) — the grind-adjust dial
+// sits in the hollow, so the centre stays flat where the dial is.
+wall_ri = 32;       // back wall inner face Ø64
+wall_ro = 40;       // back wall outer Ø80
+wall_top = 18;      // 10mm above plate top (z=8)
+wall_arc = 130;     // back wall arc (deg, centred on -y)
+ring_ro = 26;       // centre ring outer Ø52
+ring_ri = 24;       // centre ring inner Ø48 (wall 2mm)
+ring_top = 10;      // 2mm above plate top
 
 // spine
 spine_w = 20; spine_d = 22;
@@ -47,12 +50,20 @@ module rounded_plate() {
       cylinder(h = plate_t, r = plate_r);
 }
 
-module seat_frame() {
-  // 2mm outer frame around the seat, open at the front; centre is flat
-  rotate([0, 0, 150])
-    rotate_extrude(angle = frame_arc)
-      polygon([[frame_ri, 8], [frame_ro, 8], [frame_ro, frame_top],
-               [frame_ri, frame_top]]);
+module back_wall() {
+  // low arc wall at the back only; front and sides stay open
+  rotate([0, 0, 270 - wall_arc/2])
+    rotate_extrude(angle = wall_arc)
+      polygon([[wall_ri, 8], [wall_ro, 8], [wall_ro, wall_top],
+               [wall_ri, wall_top]]);
+}
+
+module centre_ring() {
+  // hollow ring catch: wall 2mm, middle open for the grind dial
+  difference() {
+    translate([0, 0, 8]) cylinder(h = ring_top - 8, r = ring_ro);
+    translate([0, 0, 7]) cylinder(h = 5, r = ring_ri);
+  }
 }
 
 module spine_block(z0, z1) {
@@ -64,7 +75,8 @@ module base_part() {
   difference() {
     union() {
       rounded_plate();
-      seat_frame();
+      back_wall();
+      centre_ring();
       spine_block(plate_t, spine_top_base);
     }
     // tenon socket at spine top
