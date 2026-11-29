@@ -34,13 +34,13 @@ socket_w = 13; socket_d = 15; socket_depth = 28;
 tenon_w = 12.4; tenon_d = 14.4;        // 0.3/side clearance
 
 // cup shelf (on top part)
-shelf_z0 = 136; shelf_t = 8;           // body alone ~110 (仮, nominal 160 = body+jar) + stub allowance
+shelf_z0 = 126; shelf_t = 8;           // body alone 100 (measured) + stub allowance 14 + clearance 4
 shelf_r  = 40;
 shelf_hole = 30;                       // centre hole so the axle stub can poke through (仮)
 cup_recess = 2.5;
 
 // top arm (crank hook, provisional — fit unverified)
-arm_z0 = 212; arm_t = 10;              // top at 222
+arm_z0 = 202; arm_t = 10;              // top at 212
 arm_w = 64; arm_y1 = 36;               // extends forward from spine
 slot_w = 24; slot_back = -6;           // U-notch for crank shaft, lid rests on arm
 
