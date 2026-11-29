@@ -12,7 +12,7 @@ cup_bore    = 63;   // catch cup recess (cup nominal Ø60)
 cup_h       = 65;   // catch cup height (nominal)
 
 // base plate
-plate_w = 106; plate_d = 110; plate_t = 8; plate_r = 6;
+plate_w = 100; plate_d = 110; plate_t = 8; plate_r = 6;
 // plate spans y in [-66, +44]; body axis at origin
 
 // body seat (owner's revision 4): back wall 10mm + centre catch as a
@@ -79,6 +79,9 @@ module base_part() {
       centre_ring();
       spine_block(plate_t, spine_top_base);
     }
+    // centre well: the grind-adjust screw protrudes below the body's
+    // rim (owner's finding), so the centre needs a 3mm escape
+    translate([0, 0, 5]) cylinder(h = 4, r = 23);
     // tenon socket at spine top
     translate([-socket_w/2, (spine_y0+spine_y1)/2 - socket_d/2,
                spine_top_base - socket_depth])
