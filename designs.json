@@ -90,6 +90,91 @@
           ]
         }
       }
+    },
+    {
+      "id": "coffee-bag-clip",
+      "name": "コーヒーバッグクリップ v1（日本の200g袋サイズ・試作）",
+      "dir": "designs/coffee-bag-clip",
+      "source": "coffee-bag-clip-v1.scad",
+      "parts": [
+        {
+          "id": "all",
+          "label": "全体",
+          "file": "coffee-bag-clip-all.stl"
+        },
+        {
+          "id": "core",
+          "label": "コア",
+          "file": "coffee-bag-clip-core.stl"
+        },
+        {
+          "id": "shell",
+          "label": "シェル",
+          "file": "coffee-bag-clip-shell.stl"
+        },
+        {
+          "id": "lid",
+          "label": "蓋",
+          "file": "coffee-bag-clip-lid.stl"
+        },
+        {
+          "id": "plug",
+          "label": "プラグ",
+          "file": "coffee-bag-clip-plug.stl"
+        }
+      ],
+      "dims": {
+        "all": {
+          "lines": [
+            [
+              [
+                -63,
+                8,
+                0
+              ],
+              [
+                63,
+                8,
+                0
+              ],
+              [
+                0,
+                26
+              ],
+              "126"
+            ],
+            [
+              [
+                63,
+                10,
+                0
+              ],
+              [
+                63,
+                10,
+                30.8
+              ],
+              [
+                26,
+                0
+              ],
+              "31"
+            ]
+          ],
+          "leaders": [
+            [
+              [
+                9.2,
+                9.2,
+                28.6
+              ],
+              -40,
+              -30,
+              "Ø26"
+            ]
+          ]
+        }
+      }
     }
   ]
 }
