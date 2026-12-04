@@ -95,7 +95,7 @@
       "id": "coffee-bag-clip",
       "name": "コーヒーバッグクリップ v1（日本の200g袋サイズ・試作）",
       "dir": "designs/coffee-bag-clip",
-      "source": "coffee-bag-clip-v1.scad",
+      "source": "coffee-bag-clip.blend",
       "parts": [
         {
           "id": "all",
@@ -145,17 +145,17 @@
             ],
             [
               [
-                63,
-                10,
+                -56,
+                0,
                 0
               ],
               [
-                63,
-                10,
+                -56,
+                0,
                 30.8
               ],
               [
-                26,
+                -26,
                 0
               ],
               "31"
@@ -164,7 +164,7 @@
           "leaders": [
             [
               [
-                9.2,
+                -28.8,
                 9.2,
                 28.6
               ],
