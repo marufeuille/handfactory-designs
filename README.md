@@ -10,3 +10,6 @@
 
 ### Kitchen（台所用品）
 * [kitchen/kaldi-bag-clip](./kitchen/kaldi-bag-clip/) — KALDI のコーヒー豆袋（幅135mm）用の注ぎ口つきクリップ（スナップ組立・サポート不要、未検証）
+
+### Phone（スマホ用品）
+* [phone/pixel10-two-part-case](./phone/pixel10-two-part-case/) — Pixel 10 用 2ピースケース（斜め分割・カメラバンプ保護・2色刷り分け対応）
