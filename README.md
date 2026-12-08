@@ -6,3 +6,4 @@
 
 ### Aquarium（水槽用品）
 * [aquarium/pothos-basket](./aquarium/pothos-basket/) — 金魚水槽用ポトス吊り下げかご（着脱式フック・サポート不要）
+* [aquarium/vp16-airlift](./aquarium/vp16-airlift/) — 金魚水槽のマットフィルター用 VP16 チェコ式エアリフト（底部・エルボ・ノズル、摩擦はめ込み）
